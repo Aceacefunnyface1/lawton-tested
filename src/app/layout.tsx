@@ -24,8 +24,33 @@ export const metadata: Metadata = {
     default: "Lawton Tested",
     template: "%s | Lawton Tested",
   },
+  metadataBase: new URL("https://lawton-tested.vercel.app"),
   description:
     "Local problem-solving guides and Lawton-area small business spotlights for dust, heat, bugs, storms, pet issues, and everyday fixes.",
+  openGraph: {
+    title: "Lawton Tested",
+    description:
+      "Local problem-solving guides and Lawton-area small business spotlights for dust, heat, bugs, storms, pet issues, and everyday fixes.",
+    url: "https://lawton-tested.vercel.app",
+    siteName: "Lawton Tested",
+    images: [
+      {
+        url: "/lawton-tested-og.png",
+        width: 1200,
+        height: 630,
+        alt: "Lawton Tested",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Lawton Tested",
+    description:
+      "Local problem-solving guides and Lawton-area small business spotlights for dust, heat, bugs, storms, pet issues, and everyday fixes.",
+    images: ["/lawton-tested-og.png"],
+  },
 };
 
 export default function RootLayout({
